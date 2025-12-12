@@ -1,0 +1,10 @@
+0 Bull Sharks
+1 Whale Shark
+2 White Sharks
+3 Basking Shark
+4 Lemon Shark
+5 Tiger Shark
+6 Ground Shark
+7 Daggernose Shark
+8 Hammerhead Shark
+9 Dogfish
